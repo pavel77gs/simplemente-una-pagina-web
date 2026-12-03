@@ -107,6 +107,50 @@ code {
     text-shadow: 1px 1px 5px lightpink;
 }
 
-#fijado {
-    background-color: lightcoral;
+
+
+/*
+Estilos a las tarjetas de links
+*/
+.linkscard {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin: 0 auto;
+    max-width:95%;
+    background-color: white;
+    transform: scale(0.98);
+    transition: 0.3s;
+    padding-bottom: 1em;
+}
+
+.linkscard:hover {
+    color: #5a6164;
+    transform: scale(1);
+    box-shadow: 8px 8px black;
+}
+
+
+.linkscard .links a {
+    color: #115cbf;
+}
+
+/*
+Quitar subrayado de los enlaces.
+*/
+a {
+  text-decoration: none;
+}
+
+/*
+Centrar en la pagina de contribuyentes para que estén en medio.
+*/
+.centrar-contribs {
+    display: block;
+    text-align: center;
+    margin: 16px 0;
+}
+
+.centrar-contribs img {
+    max-width: 100%;
+    height: auto;
 }
